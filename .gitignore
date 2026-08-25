@@ -1,0 +1,56 @@
+# Archivos generados durante la compilación
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+
+# Archivos de Visual Studio
+.vs/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Resultados de pruebas y cobertura
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Paquetes generados
+*.nupkg
+*.snupkg
+packages/
+
+# Variables de entorno y archivos locales
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
+# Archivos de bases de datos locales
+*.db
+*.mdf
+*.ldf
+
+# Archivos de registro
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
